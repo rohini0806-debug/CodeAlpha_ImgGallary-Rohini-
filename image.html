@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image Gallery</title>
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <!-- Top Navigation -->
+    <nav class="topbar">
+        <h2>🌄Image Gallery</h2>
+        <ul id="menu">
+            <li class="active" data-page="home">
+                <i class="fa-solid fa-house"></i> Home
+            </li>
+            <li data-page="trending">
+                <i class="fa-solid fa-fire"></i> Trending
+            </li>
+            <li data-page="favorites">
+                <i class="fa-solid fa-heart"></i> Favorites
+            </li>
+            <li data-page="collections">
+                <i class="fa-solid fa-folder"></i> Collections
+            </li>
+            <li data-page="downloads">
+                <i class="fa-solid fa-download"></i> Downloads
+            </li>
+            <li>
+                <div class="toggle">
+                    <i class="fa-solid fa-moon"></i>
+                    <label class="switch">
+                        <input type="checkbox" id="mode">
+                        <span class="slider"></span>
+                    </label>
+                    <i class="fa-solid fa-sun"></i>
+                </div>
+            </li>
+        </ul>
+    </nav>
+    <!-- Main Content -->
+    <div class="main">
+        <input
+            type="text"
+            id="search"
+            placeholder="Search images...">
+        <!-- Category Buttons -->
+        <div class="buttons">
+        </div>
+    </div>
+</div>
+    </div>
+        <div class="gallery" id="gallery">
+            <div class="card flowers" data-fav="false">
+                <img src="images/flower1.jpg">
+                <div class="overlay">
+                    <button>❤</button>
+                    <a href="images/flower1.jpg"
+                    download
+                    class="download-btn">⬇</a>
+                </div>
+            </div>
+            <div class="card flowers" data-fav="false">
+                <img src="images/flower2.jpg">
+                <div class="overlay">
+                    <button>❤</button>
+                    <a href="images/flower2.jpg"
+                    download
+                    class="download-btn">⬇</a>
+                </div>
+            </div>
+            <div class="card flowers" data-fav="false">
+                <img src="images/flower3.jpg">
+                <div class="overlay">
+                    <button>❤</button>
+                    <a href="images/flower3.jpg"
+                    download
+                    class="download-btn">⬇</a>
+                </div>
+            </div>
+            <div class="card flowers" data-fav="false">
+                <img src="images/flower4.jpg">
+                <div class="overlay">
+                    <button>❤</button>
+                    <a href="images/flower4.jpg"
+                    download
+                    class="download-btn">⬇</a>
+                </div>
+            </div>
+            <div class="card flowers" data-fav="false">
+                <img src="images/flower5.jpg">
+                <div class="overlay">
+                    <button>❤</button>
+                    <a href="images/flower5.jpg"
+                    download
+                    class="download-btn">⬇</a>
+                </div>
+            </div>
+            <div class="card flowers" data-fav="false">
+                <img src="images/flower6.jpg">
+                <div class="overlay">
+                    <button>❤</button>
+                    <a href="images/flower6.jpg"
+                    download
+                    class="download-btn">⬇</a>
+                </div>
+            </div>
+
+            <div class="card city" data-fav="false">
+                <img src="images/city1.jpg">
+                <div class="overlay">
+                    <button>❤</button>
+                    <a href="images/city1.jpg"
+                    download
+                    class="download-btn">⬇</a>
+                </div>
+            </div>
+            <div class="card city" data-fav="false">
+                <img src="images/city2.jpg">
+                <div class="overlay">
+                    <button>❤</button>
+                    <a href="images/city2.jpg"
+                    download
+                    class="download-btn">⬇</a>
+                </div>
+            </div>
+            <div class="card city" data-fav="false">
+                <img src="images/city3.jpg">
+                <div class="overlay">
+                    <button>❤</button>
+                    <a href="images/city3.jpg"
+                    download
+                    class="download-btn">⬇</a>
+                </div>
+            </div>
+            <div class="card city" data-fav="false">
+                <img src="images/city4.jpg">
+                <div class="overlay">
+                    <button>❤</button>
+                    <a href="images/city4.jpg"
+                    download
+                    class="download-btn">⬇</a>
+                </div>
+            </div>
+            <div class="card city" data-fav="false">
+                <img src="images/city5.jpg">
+                <div class="overlay">
+                    <button>❤</button>
+                    <a href="images/city5.jpg"
+                    download
+                    class="download-btn">⬇</a>
+                </div>
+            </div>
+            <div class="card city" data-fav="false">
+                <img src="images/city6.jpg">
+                <div class="overlay">
+                    <button>❤</button>
+                    <a href="images/city6.jpg"
+                    download
+                    class="download-btn">⬇</a>
+                </div>
+            </div>
+
+            <div class="card animals" data-fav="false">
+                <img src="images/animal1.jpg">
+                <div class="overlay">
+                    <button>❤</button>
+                    <a href="images/animal1.jpg"
+                    download
+                    class="download-btn">⬇</a>
+                </div>
+            </div>
+             <div class="card animals" data-fav="false">
+                <img src="images/animal2.jpg">
+                <div class="overlay">
+                    <button>❤</button>
+                    <a href="images/animal2.jpg"
+                    download
+                    class="download-btn">⬇</a>
+                </div>
+            </div>
+             <div class="card animals" data-fav="false">
+                <img src="images/animal3.jpg">
+                <div class="overlay">
+                    <button>❤</button>
+                    <a href="images/animal3.jpg"
+                    download
+                    class="download-btn">⬇</a>
+                </div>
+            </div>
+             <div class="card animals" data-fav="false">
+                <img src="images/animal4.jpg">
+                <div class="overlay">
+                    <button>❤</button>
+                    <a href="images/animal4.jpg"
+                    download
+                    class="download-btn">⬇</a>
+                </div>
+            </div>
+             <div class="card animals" data-fav="false">
+                <img src="images/animal5.jpg">
+                <div class="overlay">
+                    <button>❤</button>
+                    <a href="images/animal5.jpg"
+                    download
+                    class="download-btn">⬇</a>
+                </div>
+            </div>
+             <div class="card animals" data-fav="false">
+                <img src="images/animal6.jpg">
+                <div class="overlay">
+                    <button>❤</button>
+                    <a href="images/animal6.jpg"
+                    download
+                    class="download-btn">⬇</a>
+                </div>
+            </div>
+            <div class="card nature" data-fav="false">
+                <img src="images/nature1.jpg">
+                <div class="overlay">
+                    <button>❤</button>
+                    <a href="images/nature1.jpg"
+                    download
+                    class="download-btn">⬇</a>
+                </div>
+            </div>
+            <div class="card nature" data-fav="false">
+                <img src="images/nature2.jpg">
+                <div class="overlay">
+                    <button>❤</button>
+                    <a href="images/nature2.jpg"
+                    download
+                    class="download-btn">⬇</a>
+                </div>
+            </div>
+            <div class="card nature" data-fav="false">
+                <img src="images/nature3.jpg">
+                <div class="overlay">
+                    <button>❤</button>
+                    <a href="images/nature3.jpg"
+                    download
+                    class="download-btn">⬇</a>
+                </div>
+            </div>
+            <div class="card nature" data-fav="false">
+                <img src="images/nature4.jpg">
+                <div class="overlay">
+                    <button>❤</button>
+                    <a href="images/nature4.jpg"
+                    download
+                    class="download-btn">⬇</a>
+                </div>
+            </div>
+            <div class="card nature" data-fav="false">
+                <img src="images/nature5.jpg">
+                <div class="overlay">
+                    <button>❤</button>
+                    <a href="images/nature5.jpg"
+                    download
+                    class="download-btn">⬇</a>
+                </div>
+            </div>
+            <div class="card nature" data-fav="false">
+                <img src="images/nature6.jpg">
+                <div class="overlay">
+                    <button>❤</button>
+                    <a href="images/nature6.jpg"
+                    download
+                    class="download-btn">⬇</a>
+                </div>
+            </div>
+            <div class="card mountains" data-fav="false">
+                <img src="images/mountain1.jpg">
+                <div class="overlay">
+                    <button>❤</button>
+                    <a href="images/mountain1.jpg"
+                    download
+                    class="download-btn">⬇</a>
+                </div>
+            </div>
+            <div class="card mountains" data-fav="false">
+                <img src="images/mountain2.jpg">
+                <div class="overlay">
+                    <button>❤</button>
+                    <a href="images/mountain2.jpg"
+                    download
+                    class="download-btn">⬇</a>
+                </div>
+            </div>
+            <div class="card mountains" data-fav="false">
+                <img src="images/mountain3.jpg">
+                <div class="overlay">
+                    <button>❤</button>
+                    <a href="images/mountain3.jpg"
+                    download
+                    class="download-btn">⬇</a>
+                </div>
+            </div>
+            <div class="card mountains" data-fav="false">
+                <img src="images/mountain4.jpg">
+                <div class="overlay">
+                    <button>❤</button>
+                    <a href="images/mountain4.jpg"
+                    download
+                    class="download-btn">⬇</a>
+                </div>
+            </div>
+            <div class="card mountains" data-fav="false">
+                <img src="images/mountain5.jpg">
+                <div class="overlay">
+                    <button>❤</button>
+                    <a href="images/mountain5.jpg"
+                    download
+                    class="download-btn">⬇</a>
+                </div>
+            </div>
+            <div class="card mountains" data-fav="false">
+                <img src="images/mountain6.jpg">
+                <div class="overlay">
+                    <button>❤</button>
+                    <a href="images/mountain6.jpg"
+                    download
+                    class="download-btn">⬇</a>
+                </div>
+            </div>         
+        </div>
+        <!-- Collections Panel -->
+         <div id="collectionsPanel" class="panel" style="display:none;">
+            <h2>Collections</h2>
+            <div class="collection-list">
+                <div class="album" onclick="showCollection('flowers')">
+                    🌸 Flowers
+                </div>
+                <div class="album" onclick="showCollection('nature')">
+                    🌿 Nature
+                </div>
+                <div class="album" onclick="showCollection('city')">
+                    🏙 City
+                </div>
+                <div class="album" onclick="showCollection('animals')">
+                    🐶 Animals
+                </div>
+                <div class="album" onclick="showCollection('mountains')">
+                    🏔 Mountains
+                </div>
+            </div>
+        </div>
+        <!-- Downloads -->
+         <div id="downloadsPanel" class="panel" style="display:none;">
+            <div id="downloadGallery"></div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
